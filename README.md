@@ -19,7 +19,7 @@ terminal product experience:
 - **Navigate** with tabs, arrow keys, number keys or the mouse
 - **Never** get a real shell, command execution, or file transfer
 
-It's hosted on a tiny VPS and replies to anyone.
+It's hosted on a tiny VPS and replies to anyone. If inaccessible, assume I forgot to pay for it.
 
 ---
 
